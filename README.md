@@ -13,7 +13,7 @@ Dive operators on West Maui would use this prediction to determine when not to s
 ## 4. Data sources
 | Source | URL | What I will use | How I get it |
 |---|---|---|---|
-| Hawaiʻi Department of Health, Clean Water Branch Beach Water Quality Data (via PacIOOS ERDDAP) | https://pae-paha.pacioos.hawaii.edu/erddap/tabledap/cwb_water_quality.html | Sample date, beach name, latitude/longitude, enterococcus (CFU/100 mL), 2010–present, West Maui sites (1,000+ samples) | Downloaded as CSV from ERDDAP |
+| Hawaiʻi Department of Health, Clean Water Branch Beach Water Quality Data (via PacIOOS ERDDAP) | https://pae-paha.pacioos.hawaii.edu/erddap/tabledap/cwb_water_quality.html | Sample date, beach name, latitude/longitude, enterococcus (CFU/100 mL), 2010–present, West Maui sites (1,000+ samples) | Pulled by code (ERDDAP CSV URL in notebook 01) |
 | Open-Meteo Historical Weather API | https://open-meteo.com/en/docs/historical-weather-api | Daily rainfall (`precipitation_sum`, mm) at West Maui beach coordinates | **Pulled by code** (API request in Python) |
 
 ## 5. Plan
