@@ -2,7 +2,7 @@
 ICS 173 Final Project Proposal: Ashley Getz
 
 ## 1. Track
-**C: Hawaiʻi Open Data** (requesting approval)
+**C: Hawaiʻi Open Data** (approved)
 
 ## 2. Question
 How well does one day of rain before collection predict enterococcus colony-forming units per 100 mL at West Maui beaches?
@@ -24,3 +24,4 @@ Dive operators on West Maui would use this prediction to determine when not to s
 - **Model 1:** Linear regression.
 - **Model 2:** Regression tree / random forest (zyBook Ch. 11), which can capture non-linear effects such as heavy rain causing sudden spikes.
 - **Metric:** RMSLE as the main metric, because bacteria counts are highly skewed (most samples are low, a few after storms are very high), plus MAE for an easy-to-read error in CFU/100 mL. I will also report results for individual dive sites (Kahekili, Olowalu).
+- Taking the suggestion, I will compare 1-, 2- and 3-day rain totals and try the yes/no version (> 130)
