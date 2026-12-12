@@ -1,5 +1,5 @@
 # Rain and Reef Water: Predicting Enterococcus at West Maui Beaches
-ICS 173 Final Project Proposal: Ashley Getz
+ICS 173 Final Project: Ashley Getz
 
 ## 1. Track
 **C: Hawaiʻi Open Data** (approved)
@@ -55,4 +55,4 @@ The research question asked how well one day of rain predicts Enterococcus at We
 - `reports/slides.pdf` – presentation slides
 
 ## 9. Video
-(link added after recording)
+[(Getz Presentation)](https://drive.google.com/file/d/1A_8CEAbwS08e4A6k20PA-li-f7He9LIh/view?usp=drive_link)
